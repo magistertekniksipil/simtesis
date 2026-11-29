@@ -69,7 +69,7 @@ Website gratis untuk memantau progres penelitian tesis, mulai dari pengajuan jud
 5. Di toolbar atas, pilih fungsi **`setup`** lalu klik **▶ Jalankan**.
    - Akan muncul permintaan izin. Klik **Tinjau izin**, pilih akun, lalu **Lanjutan → Buka (tidak aman)** dan **Izinkan**. Peringatan ini normal karena skripnya milik Anda sendiri.
    - Setelah selesai, spreadsheet berisi sheet `Users`, `Tesis`, `Berkas`, `Catatan`, `Publikasi`, dan di Drive Anda muncul folder **Berkas Tesis MTS FTUJB**.
-   - Akun admin pertama: **username `admin`, password `admin12345`**. Segera ganti password setelah login.
+  
 
 ### Langkah B — Deploy sebagai Web App
 1. Di editor Apps Script, klik **Deploy → Deployment baru**.
